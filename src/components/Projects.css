@@ -1,0 +1,14 @@
+.projects {
+  padding-top: 4rem; /* compensate for fixed header */
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  padding: 1rem 0;
+}
+
+.projects h2 {
+  margin-bottom: 1.25rem;
+}

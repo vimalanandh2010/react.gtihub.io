@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Virtual Pad",
+    "description": "An interactive virtual notepad application with a modern interface that allows users to create and edit digital notes in real-time.",
+    "tech": "HTML, CSS, JavaScript",
+    "link": "https://vimalanandh2010.github.io/virtualpad.github.io/"
+  },
+  {
+    "title": "Treasure Hunt",
+    "description": "An engaging web-based treasure hunt game where players solve clues and navigate through different levels to find hidden treasures.",
+    "tech": "HTML, CSS, JavaScript",
+    "link": "https://vimalanandh2010.github.io/treausrehunt.github.io/"
+  },
+  {
+    "title": "Arrangement",
+    "description": "A visual arrangement tool that helps users organize and sort items in a clean, intuitive interface.",
+    "tech": "HTML, CSS, JavaScript",
+    "link": "https://vimalanandh2010.github.io/arrangement.github.io/"
+  }
+]
